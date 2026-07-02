@@ -1,0 +1,6 @@
+{
+  "name": "NutriAgent",
+  "description": "AI-powered calorie constituent agent and food analyzer, physical stats tracker, and fitness leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
